@@ -1,0 +1,1 @@
+the holiday redesign is a HUGE update to Novagon Chat with adds a light theme and a more polished UI.
